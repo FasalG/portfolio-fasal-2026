@@ -18,8 +18,8 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Munshid Rahman K | AI/ML Engineer Portfolio',
-  description: 'Interactive portfolio of Munshid Rahman K, an AI/ML Engineer translating advanced machine learning techniques into scalable solutions.',
+  title: 'Fasal Gafoor K | Full Stack Engineer Portfolio',
+  description: 'Interactive portfolio of Fasal Gafoor K, an AI-driven Full Stack Software Engineer creating dynamic, scalable solutions.',
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

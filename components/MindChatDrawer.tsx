@@ -16,9 +16,9 @@ interface MindChatDrawerProps {
 }
 
 const PRESET_PROMPTS = [
-  "What agentic AI frameworks have you built?",
-  "Tell me about the Churn prediction suite.",
-  "Which databases and vector engines do you use?",
+  "What web stacks and frameworks are you an expert in?",
+  "Tell me about the Smarttaxi fleet management system.",
+  "What is your experience with AWS server-side infrastructure?",
   "How can I contact or hire you?",
 ];
 
@@ -33,7 +33,7 @@ export default function MindChatDrawer({ isOpen, onClose }: MindChatDrawerProps)
   const [messages, setMessages] = useState<Message[]>([
     {
       role: "assistant",
-      content: "Hello traveler. I am Munshid's specialized Digital Brain. Ask me anything about his technical expertise, agentic machine learning systems, or mentoring history.",
+      content: "Hello traveler. I am Fasal's specialized Digital Brain. Ask me anything about his technical expertise in Full Stack development, AWS, or AI-driven systems.",
     },
   ]);
   const [inputText, setInputText] = useState("");
@@ -130,7 +130,7 @@ export default function MindChatDrawer({ isOpen, onClose }: MindChatDrawerProps)
                 </div>
                 <div>
                   <h3 className="font-sans font-medium text-white tracking-wide text-sm leading-none flex items-center gap-1.5">
-                    Munshid&apos;s Digital Brain
+                    Fasal&apos;s Digital Brain
                     <span className="w-2 h-2 rounded-full bg-emerald-500 animate-ping" />
                   </h3>
                   <span className="font-mono text-[10px] text-gray-400">Powered by Gemini 3.5 Flash</span>
