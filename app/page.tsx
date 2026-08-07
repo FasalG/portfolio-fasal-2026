@@ -207,55 +207,55 @@ export default function Page() {
 
   const expertiseData = [
     {
-      id: "frontend-ecosystem",
-      title: "Frontend & Web Ecosystem",
-      icon: <Layers className="w-6 h-6 text-orange-400" />,
-      tagline: "responsive single-page applications",
+      id: "automation-ai-workflows",
+      title: "Automation & AI Workflows",
+      icon: <Brain className="w-6 h-6 text-orange-400" />,
+      tagline: "autonomous pipelines & intelligent LLMs",
       glowClass: "panel-glow",
       colorTheme: "amber",
       skills: [
-        { name: "Angular 17+ Ecosystem", level: "expert" },
-        { name: "React & Modern UI", level: "advanced" },
-        { name: "Typescript & Modern JS", level: "expert" },
-        { name: "HTML5, CSS3, SCSS", level: "expert" },
-        { name: "RxJS & NgRx State Management", level: "expert" },
-        { name: "Angular Material & Bootstrap", level: "expert" }
+        { name: "n8n & Make.com (Integromat)", level: "expert" },
+        { name: "WhatsApp Business API", level: "expert" },
+        { name: "MS Excel & Google Sheets Automation", level: "expert" },
+        { name: "Antigravity, Claude & LLM Toolchains", level: "expert" },
+        { name: "Agentic AI & Vector Indexing", level: "expert" },
+        { name: "Multi-App Webhooks & Data Pipelines", level: "expert" }
       ],
-      tools: ["Angular", "React", "TypeScript", "SCSS", "RxJS", "HTML5"]
+      tools: ["n8n", "Make.com", "WhatsApp API", "Excel Scripting", "Antigravity", "Claude", "LLMs"]
     },
     {
-      id: "backend-infrastructure",
-      title: "Backend & Cloud Infrastructure",
-      icon: <Database className="w-6 h-6 text-violet-400" />,
-      tagline: "scalable server-side solutions",
+      id: "frontend-ecosystem",
+      title: "Frontend & Web Ecosystem",
+      icon: <Layers className="w-6 h-6 text-violet-400" />,
+      tagline: "responsive single-page applications",
       glowClass: "panel-glow-purple",
       colorTheme: "violet",
       skills: [
-        { name: "Node.js & Express.js", level: "expert" },
-        { name: ".NET Core & Entity Framework", level: "expert" },
-        { name: "AWS S3 & IAM Architecure", level: "expert" },
-        { name: "MongoDB & PostgreSQL", level: "expert" },
-        { name: "Springboot & Java", level: "advanced" },
-        { name: "MSSQL & Dapper ORM", level: "advanced" }
+        { name: "Angular 21+ Ecosystem", level: "expert" },
+        { name: "React & Modern UI Frameworks", level: "advanced" },
+        { name: "TypeScript & SCSS / Tailwind", level: "expert" },
+        { name: "RxJS & NgRx State Management", level: "expert" },
+        { name: "HTML5, CSS3 & Modern JS", level: "expert" },
+        { name: "Angular Material & Bootstrap", level: "expert" }
       ],
-      tools: ["Node.js", ".NET", "AWS", "MongoDB", "PostgreSQL", "MSSQL"]
+      tools: ["Angular 21+", "React", "TypeScript", "SCSS", "RxJS", "HTML5"]
     },
     {
-      id: "automation-ai",
-      title: "Agentic AI & Operations",
-      icon: <Brain className="w-6 h-6 text-emerald-400" />,
-      tagline: "AI-driven development and tooling",
+      id: "backend-infrastructure",
+      title: "Backend & Cloud Integration",
+      icon: <Database className="w-6 h-6 text-emerald-400" />,
+      tagline: "scalable API engines & data stores",
       glowClass: "panel-glow-gold",
       colorTheme: "emerald",
       skills: [
-        { name: "Antigravity IDE & Automation", level: "expert" },
-        { name: "Claude & LLM Integration", level: "expert" },
-        { name: "Cursor AI Workflows", level: "expert" },
-        { name: "Google Maps API Integrations", level: "expert" },
-        { name: "SEO & Google Analytics", level: "advanced" },
-        { name: "Agile / Scrum Delivery", level: "advanced" }
+        { name: "Node.js, Express.js & .NET Core", level: "expert" },
+        { name: "Entity Framework & Dapper ORM", level: "expert" },
+        { name: "AWS S3 & IAM Architecture", level: "expert" },
+        { name: "PostgreSQL, MongoDB & MSSQL", level: "expert" },
+        { name: "Event-Driven RESTful APIs", level: "expert" },
+        { name: "Springboot & Java Services", level: "advanced" }
       ],
-      tools: ["Antigravity", "Claude", "Cursor", "Google Analytics", "Postman", "Git"]
+      tools: ["Node.js", ".NET Core", "AWS S3/IAM", "PostgreSQL", "MongoDB", "MSSQL"]
     }
   ];
 
@@ -263,37 +263,37 @@ export default function Page() {
     {
       index: "01",
       title: "Smarttaxi Fleet Management",
-      scope: "Enterprise Fleet Operations",
-      context: "Comprehensive fleet management system engineered to handle complex taxi operations, dispatching, and real-time tracking efficiently.",
-      deepDive: "Developed the core architecture using Angular for the frontend and a scalable Node.js/Express.js backend. Integrated live Google Maps tracking to ensure seamless driver-rider matching. Maintained robust RESTful APIs for real-time dispatch synchronization.",
-      tags: ["Angular", "Node.js", "Express.js", "Google Maps API", "Fleet Management"],
+      scope: "Fleet Logistics & Event Pipeline",
+      context: "Automated taxi fleet dispatching, routing, and real-time tracking systems, transforming manual dispatcher workloads into automated event-driven pipelines.",
+      deepDive: "Engineered core architecture combining Angular frontend with a scalable Node.js/Express backend. Integrated event-driven webhooks and live Google Maps tracking to replace manual dispatcher dispatching, slashing logistics coordination overhead by up to 40%.",
+      tags: ["n8n & Webhooks", "Node.js", "Express.js", "Google Maps API", "Fleet Logistics"],
       link: "https://github.com"
     },
     {
       index: "02",
       title: "Sales Management System",
-      scope: "Order Receiving & Pipeline",
-      context: "Robust B2B/B2C platform for continuous order receiving, tracking, and complex sales pipeline management.",
-      deepDive: "Designed end-to-end features utilizing .NET and Entity Framework for secure data handling. Incorporated advanced dashboards for inventory and sales reporting to minimize operational bottlenecks and provide deep business intelligence.",
-      tags: [".NET", "Entity Framework", "MSSQL", "Dashboards", "Sales Pipeline"],
+      scope: "Order Webhooks & Auto-Pipeline",
+      context: "Robust B2B/B2C platform with automatic order-receiving webhooks, instant payment verification notifications, and automated pipeline status transitions.",
+      deepDive: "Designed end-to-end automated pipelines utilizing .NET Core and Entity Framework for zero-friction order ingestion. Incorporated automated messaging triggers and live executive inventory dashboards, cutting administrative order processing time to near-zero.",
+      tags: [".NET Core", "Entity Framework", "MSSQL", "WhatsApp / Notification Triggers", "Sales Automation"],
       link: "https://github.com"
     },
     {
       index: "03",
       title: "Enterprise Admin Dashboards",
-      scope: "Data Visualization & Metrics",
-      context: "Comprehensive admin dashboards utilizing advanced charts and tables to significantly enhance data visualization for end-users.",
-      deepDive: "Architected intuitive interfaces with Angular ReactiveForms and FormGroup for efficient data processing. Leveraged backend .NET endpoints to seamlessly feed aggregated metrics to the frontend components in real-time.",
-      tags: ["Angular", "ReactiveForms", ".NET", "Data Visualization", "Admin Panels"],
+      scope: "Legacy Sync & Executive Portals",
+      context: "Real-time administrative dashboards integrating automatic data synchronization from multiple legacy databases and Excel sheets, generating instant executive reports.",
+      deepDive: "Architected high-performance interfaces with Angular ReactiveForms and FormGroup for streamlined back-office management. Integrated .NET API endpoints that automatically pull, sanitize, and aggregate legacy spreadsheet data into real-time visual analytics.",
+      tags: ["Angular 21+", "Excel Auto-Sync", ".NET Core", "Data Pipelines", "Admin Portals"],
       link: "https://github.com"
     },
     {
       index: "04",
       title: "E-commerce Architecture",
-      scope: "Scalable Web Storefront",
-      context: "Designed, developed, and maintained e-commerce web applications ensuring high performance and data integrity.",
-      deepDive: "Implemented Angular 17 features with server-side rendering to enhance application performance and SEO. Integrated Google Tag Manager for analytics and utilized scalable AWS backend services for reliable transaction processing.",
-      tags: ["Angular 17", "SSR", "SEO", "AWS", "E-commerce"],
+      scope: "Transactional & Stock Pipelines",
+      context: "Full-stack transactional shopping platforms featuring automatic stock alerts, automated email invoices, and real-time shipping API handler integrations.",
+      deepDive: "Implemented Angular 17+ with server-side rendering for optimal speed and search visibility. Engineered automated inventory webhooks, transaction confirmation dispatchers, and AWS cloud backend storage for zero-touch order fulfillment.",
+      tags: ["Angular 17+", "SSR", "AWS Cloud", "Inventory Webhooks", "Shipping API"],
       link: "https://github.com"
     }
   ];
@@ -323,7 +323,7 @@ export default function Page() {
               <span className="font-display font-medium text-white tracking-tight text-sm block leading-none">
                 fasalgafoor.k
               </span>
-              <span className="font-mono text-[9px] text-gray-400 tracking-wider">FULL STACK DEV</span>
+              <span className="font-mono text-[9px] text-gray-400 tracking-wider">BUSINESS AUTOMATION SPECIALIST</span>
             </div>
           </button>
 
@@ -495,7 +495,7 @@ export default function Page() {
               >
                 <Sparkles className="w-3.5 h-3.5 text-orange-400" />
                 <span className="font-mono text-[10px] uppercase text-gray-300 tracking-widest">
-                  01 / CORE INTELLIGENCE
+                  01 / AUTOMATION INTELLIGENCE
                 </span>
               </motion.div>
 
@@ -504,20 +504,20 @@ export default function Page() {
                 <span className="block mb-2 text-white">
                   <span className="inline-block bg-gradient-to-r from-amber-500/10 via-amber-600/10 to-orange-500/10 border border-amber-500/20 rounded-full px-4 py-0.5 sm:px-5 sm:py-1 text-[#fffcf0] align-middle mr-2.5 sm:mr-4 shadow-[inset_0_1px_1px_rgba(255,255,255,0.05),0_4px_12px_rgba(0,0,0,0.5)]">
                     <CinematicReveal
-                      words="engineering"
+                      words="architecting"
                       delay={0.15}
                       wordDelay={0.05}
                     />
                   </span>
                   <CinematicReveal
-                    words="scalable web stacks"
+                    words="business automation systems"
                     delay={0.35}
                     wordDelay={0.05}
                   />
                 </span>
                 <span className="bg-gradient-to-r from-orange-400 via-amber-400 to-violet-400 bg-clip-text text-transparent italic inline-block mt-1 sm:mt-0">
                   <CinematicReveal
-                    words="with ai integration."
+                    words="with intelligent ai workflows."
                     delay={0.45}
                     wordDelay={0.05}
                   />
@@ -527,7 +527,7 @@ export default function Page() {
               {/* Structured Minimal Human Subheading with Cinematic Blur Transition */}
               <CinematicSubheading delay={0.8}>
                 <p className="text-base sm:text-lg md:text-xl text-gray-300 leading-relaxed font-sans max-w-2xl font-normal">
-                  focused on building production-grade full-stack applications, intelligent agentic workflows, responsive frontend architectures, and robust backend systems.
+                  I design, build, and deploy autonomous systems that combine dynamic Angular frontends, robust .NET/Node.js backends, secure AWS infrastructure, and intelligent AI-driven automation workflows (n8n, Make.com) to eliminate repetitive manual work, optimize headcount, and drive business efficiency.
                 </p>
               </CinematicSubheading>
 
@@ -595,7 +595,7 @@ export default function Page() {
                   <div className="absolute top-3 left-4 z-20 flex items-center gap-2">
                     <span className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" />
                     <span className="font-mono text-[8px] uppercase text-gray-450 tracking-widest font-bold">
-                      SYSTEM: ACTIVE_NODE //
+                      SYSTEM: AUTOMATION_NODE //
                     </span>
                   </div>
 
@@ -603,7 +603,7 @@ export default function Page() {
                     <div className="relative w-full h-full rounded-xl overflow-hidden bg-[#101014] border border-white/5 group-hover/avatar:border-amber-500/20 transition-colors duration-500">
                       <Image
                         src={customAvatar || munshidAvatar}
-                        alt="Fasal Gafoor K - Full Stack Engineer Photo"
+                        alt="Fasal Gafoor K - Business Automation Specialist Photo"
                         className="object-cover transition-transform duration-700 ease-out group-hover/avatar:scale-105"
                         fill
                         sizes="(max-width: 768px) 100vw, 360px"
@@ -617,14 +617,14 @@ export default function Page() {
                   <div className="px-5 py-4 border-t border-white/5 bg-[#09090b]/90 z-20 flex justify-between items-center transform-gpu" style={{ transform: "translateZ(30px)" }}>
                     <div className="space-y-0.5">
                       <span className="font-mono text-[9px] uppercase tracking-widest text-amber-500 font-bold">
-                        ENGINEER // IDENT
+                        SPECIALIST // IDENT
                       </span>
                       <h4 className="font-display font-medium text-sm text-white tracking-wide">
                         Fasal Gafoor K
                       </h4>
                     </div>
-                    <div className="font-mono text-[9px] text-gray-500 px-2 py-1 rounded bg-white/5 border border-white/5 uppercase select-none font-bold">
-                      FULL STACK
+                    <div className="font-mono text-[8px] text-orange-400 px-2 py-1 rounded bg-orange-500/10 border border-orange-500/20 uppercase select-none font-bold">
+                      BUSINESS AUTOMATION SPECIALIST
                     </div>
                   </div>
                 </ProjectTiltCard>
@@ -637,45 +637,45 @@ export default function Page() {
             <div className="lg:col-span-5 space-y-4">
               <span className="font-mono text-xs uppercase text-orange-400 tracking-widest flex items-center gap-1.5 font-bold">
                 <Brain className="w-4 h-4 text-orange-400" />
-                02 / DEVELOPMENT IDENTITY
+                02 / AUTOMATION ARCHITECTURE
               </span>
               <h3 className="text-2xl sm:text-3xl font-display font-medium text-white leading-tight lowercase">
-                architecting scalable web experiences.
+                architecting high-impact business automation systems.
               </h3>
               <p className="text-gray-400 font-sans text-sm leading-relaxed max-w-md">
-                I design and deploy robust systems that combine dynamic Angular frontends, secure .NET/Node.js backends, scalable AWS infrastructure, and intelligent AI-driven workflows into production-ready business solutions.
+                I turn manual spreadsheets, disconnected admin workflows, and repetitive back-office tasks into zero-touch automated systems powered by full-stack software and AI integrations.
               </p>
             </div>
 
             <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6 bg-[#09080d]/40 backdrop-blur-md p-6 rounded-2xl border border-white/5">
               <div className="space-y-3">
                 <span className="block font-mono text-[9px] text-orange-450 uppercase tracking-widest font-bold">
-                  {"// My work revolves around:"}
+                  {"// The Pillars of My Work:"}
                 </span>
                 <ul className="space-y-2 text-xs text-gray-300 font-sans">
                   <li className="flex items-center gap-2">
                     <span className="w-1.5 h-1.5 rounded-full bg-orange-400/80 flex-shrink-0" />
-                    Full-Stack Web Development
+                    End-to-End Business Automation
                   </li>
                   <li className="flex items-center gap-2">
                     <span className="w-1.5 h-1.5 rounded-full bg-orange-400/80 flex-shrink-0" />
-                    Server-Side AWS Architecture
+                    Custom Admin Portals & Dashboards
                   </li>
                   <li className="flex items-center gap-2">
                     <span className="w-1.5 h-1.5 rounded-full bg-orange-400/80 flex-shrink-0" />
-                    Agentic AI Tools Integration
+                    Agentic AI & Workflow Integrations (n8n, Make)
                   </li>
                   <li className="flex items-center gap-2">
                     <span className="w-1.5 h-1.5 rounded-full bg-orange-400/80 flex-shrink-0" />
-                    Fleet & Sales Management Systems
+                    Messaging Automation (WhatsApp Business API)
                   </li>
                   <li className="flex items-center gap-2">
                     <span className="w-1.5 h-1.5 rounded-full bg-orange-400/80 flex-shrink-0" />
-                    Scalable E-Commerce Pipelines
+                    Spreadsheet & Legacy System Pipelines (Excel / Sheets)
                   </li>
                   <li className="flex items-center gap-2">
                     <span className="w-1.5 h-1.5 rounded-full bg-orange-400/80 flex-shrink-0" />
-                    Complex Enterprise Dashboards
+                    Automated E-Commerce & Fleet Pipelines
                   </li>
                 </ul>
               </div>
@@ -683,16 +683,17 @@ export default function Page() {
               <div className="space-y-4 border-t sm:border-t-0 sm:border-l border-white/10 pt-4 sm:pt-0 sm:pl-6 flex flex-col justify-between">
                 <div>
                   <span className="block font-mono text-[9px] text-orange-450 uppercase tracking-widest font-bold mb-2">
-                    {"// Building With"}
+                    {"// Building & Automating With"}
                   </span>
                   <p className="text-xs text-gray-300 leading-relaxed font-sans">
-                    Angular 17+, .NET Core, Node.js, Express, AWS S3/IAM, MongoDB, PostgreSQL, and Agentic AI tools like Antigravity & Claude.
+                    n8n, Make.com, WhatsApp Business API, MS Excel & Sheets Automation, Angular 21+, .NET Core, Node.js, AWS, PostgreSQL, and LLMs (Claude, Antigravity).
                   </p>
                 </div>
                 <div className="flex flex-wrap gap-1.5 pt-2">
-                  <span className="text-[9px] font-mono bg-white/5 border border-white/5 text-gray-400 px-2.5 py-1 rounded">ANGULAR</span>
+                  <span className="text-[9px] font-mono bg-orange-500/10 border border-orange-500/20 text-orange-300 px-2.5 py-1 rounded">N8N & MAKE</span>
+                  <span className="text-[9px] font-mono bg-orange-500/10 border border-orange-500/20 text-orange-300 px-2.5 py-1 rounded">WHATSAPP API</span>
+                  <span className="text-[9px] font-mono bg-white/5 border border-white/5 text-gray-400 px-2.5 py-1 rounded">ANGULAR 21+</span>
                   <span className="text-[9px] font-mono bg-white/5 border border-white/5 text-gray-400 px-2.5 py-1 rounded">.NET CORE</span>
-                  <span className="text-[9px] font-mono bg-white/5 border border-white/5 text-gray-400 px-2.5 py-1 rounded">NODE.JS</span>
                   <span className="text-[9px] font-mono bg-white/5 border border-white/5 text-gray-400 px-2.5 py-1 rounded">AWS</span>
                 </div>
               </div>
@@ -703,32 +704,32 @@ export default function Page() {
           <div className="mt-16 sm:mt-24 border-t border-white/10 pt-12">
             <span className="font-mono text-xs uppercase text-violet-400 tracking-widest flex items-center gap-1.5 font-bold mb-8">
               <TrendingUp className="w-4 h-4 text-violet-400" />
-              06 / SYSTEM METRICS
+              06 / AUTOMATION METRICS & ROI
             </span>
             <div className="grid grid-cols-2 lg:grid-cols-6 gap-4">
               <div className="p-4 bg-white/5 border border-white/5 hover:border-violet-500/20 rounded-xl space-y-1 group transition-all text-left">
                 <span className="block text-2xl font-semibold text-white tracking-tight group-hover:text-violet-450 transition-colors">4+</span>
-                <span className="block text-[9px] font-mono text-gray-450 uppercase tracking-widest leading-normal">Years Experience</span>
+                <span className="block text-[9px] font-mono text-gray-450 uppercase tracking-widest leading-normal">Years Engineering</span>
               </div>
               <div className="p-4 bg-white/5 border border-white/5 hover:border-violet-500/20 rounded-xl space-y-1 group transition-all text-left">
                 <span className="block text-2xl font-semibold text-white tracking-tight group-hover:text-violet-450 transition-colors">10+</span>
-                <span className="block text-[9px] font-mono text-gray-450 uppercase tracking-widest leading-normal">Enterprise Apps Delivered</span>
+                <span className="block text-[9px] font-mono text-gray-450 uppercase tracking-widest leading-normal">Automated Systems Built</span>
               </div>
               <div className="p-4 bg-white/5 border border-white/5 hover:border-violet-500/20 rounded-xl space-y-1 group transition-all text-left">
-                <span className="block text-2xl font-semibold text-white tracking-tight group-hover:text-violet-450 transition-colors">Expert</span>
-                <span className="block text-[9px] font-mono text-gray-450 uppercase tracking-widest leading-normal">AWS Architecture</span>
+                <span className="block text-2xl font-semibold text-white tracking-tight group-hover:text-violet-450 transition-colors">40%</span>
+                <span className="block text-[9px] font-mono text-gray-450 uppercase tracking-widest leading-normal">Logistics Overhead Cut</span>
               </div>
               <div className="p-4 bg-white/5 border border-white/5 hover:border-violet-500/20 rounded-xl space-y-1 group transition-all text-left">
-                <span className="block text-2xl font-semibold text-white tracking-tight group-hover:text-violet-450 transition-colors">Engineered</span>
-                <span className="block text-[9px] font-mono text-gray-450 uppercase tracking-widest leading-normal">Scalable Sales Pipelines</span>
+                <span className="block text-2xl font-semibold text-white tracking-tight group-hover:text-violet-450 transition-colors">Near-Zero</span>
+                <span className="block text-[9px] font-mono text-gray-450 uppercase tracking-widest leading-normal">Order Processing Time</span>
               </div>
               <div className="p-4 bg-white/5 border border-white/5 hover:border-violet-500/20 rounded-xl space-y-1 group transition-all text-left">
-                <span className="block text-2xl font-semibold text-white tracking-tight group-hover:text-violet-450 transition-colors">Built</span>
-                <span className="block text-[9px] font-mono text-gray-450 uppercase tracking-widest leading-normal">E-Commerce Web Platforms</span>
+                <span className="block text-2xl font-semibold text-white tracking-tight group-hover:text-violet-450 transition-colors">Zero-Touch</span>
+                <span className="block text-[9px] font-mono text-gray-450 uppercase tracking-widest leading-normal">Excel & Legacy Sync</span>
               </div>
               <div className="p-4 bg-white/5 border border-white/5 hover:border-violet-500/20 rounded-xl space-y-1 group transition-all text-left">
-                <span className="block text-2xl font-semibold text-white tracking-tight group-hover:text-violet-450 transition-colors">Automated</span>
-                <span className="block text-[9px] font-mono text-gray-450 uppercase tracking-widest leading-normal">Agentic Dev Workflows</span>
+                <span className="block text-2xl font-semibold text-white tracking-tight group-hover:text-violet-450 transition-colors">Agentic</span>
+                <span className="block text-[9px] font-mono text-gray-450 uppercase tracking-widest leading-normal">n8n / AI Pipelines</span>
               </div>
             </div>
           </div>
@@ -815,7 +816,7 @@ export default function Page() {
               </h2>
               <CinematicSubheading delay={0.4}>
                 <p className="text-sm sm:text-base text-gray-400 font-sans max-w-xl">
-                  An exhaustive stack built for high-accuracy reasoning, prompt evaluated models, quality-controlled testing pipelines, and fast vector indexing.
+                  An exhaustive stack built for visual workflow engineering, multi-app webhooks, LLM agent toolchains, high-accuracy reasoning, and fast vector indexing.
                 </p>
               </CinematicSubheading>
             </div>
@@ -957,17 +958,17 @@ export default function Page() {
             <div className="space-y-3 mb-16">
               <span className="font-mono text-xs uppercase text-amber-500 tracking-widest flex items-center gap-1.5 font-bold">
                 <Layers className="w-3.5 h-3.5" />
-                04 / INTELLIGENT SYSTEMS
+                04 / AUTOMATED SYSTEMS & CASE STUDIES
               </span>
               <h2 className="text-3xl sm:text-5xl font-display font-medium tracking-tight lowercase">
-                <CinematicReveal words="featured intelligent" delay={0.1} />{" "}
+                <CinematicReveal words="featured automation" delay={0.1} />{" "}
                 <span className="italic block sm:inline text-amber-500">
                   <CinematicReveal words="systems." delay={0.25} />
                 </span>
               </h2>
               <CinematicSubheading delay={0.4}>
                 <p className="text-sm sm:text-base text-gray-400 font-sans max-w-xl">
-                  Real-world deployment case studies demonstrating production MLOps integration, contextual LangGraph setups, and deep vector indexing.
+                  Real-world deployment case studies demonstrating process automation, zero-touch event pipelines, and human labor overhead reduction.
                 </p>
               </CinematicSubheading>
             </div>
@@ -1092,7 +1093,7 @@ export default function Page() {
             <div className="space-y-3 mb-16">
               <span className="font-mono text-xs uppercase text-orange-450 tracking-widest flex items-center gap-1.5 font-bold">
                 <Briefcase className="w-3.5 h-3.5" />
-                05 / ENGINEERING TIMELINE
+                05 / CAREER & AUTOMATION MILESTONES
               </span>
               <h2 className="text-3xl sm:text-5xl font-display font-medium tracking-tight lowercase">
                 <CinematicReveal words="professional journey &" delay={0.1} />{" "}
@@ -1102,7 +1103,7 @@ export default function Page() {
               </h2>
               <CinematicSubheading delay={0.4}>
                 <p className="text-sm sm:text-base text-gray-400 font-sans max-w-xl">
-                  Dedicated experience architecting intelligent backend systems, training technical minds, and implementing enterprise MLOps.
+                  Dedicated experience building business automation solutions, streamlining college administration & accounting software, and architecting enterprise web tools.
                 </p>
               </CinematicSubheading>
             </div>
@@ -1118,26 +1119,26 @@ export default function Page() {
                 <div className="grid grid-cols-1 md:grid-cols-12 gap-4 items-start bg-[#09080d]/40 border border-white/5 group-hover:border-white/10 p-6 md:p-8 rounded-2xl backdrop-blur-md transition-all">
                   <div className="md:col-span-4 space-y-1">
                     <span className="font-mono text-xs text-orange-400 font-bold uppercase tracking-wider">MeshiLogic</span>
-                    <h3 className="font-display font-semibold text-lg text-white">Software Engineer</h3>
+                    <h3 className="font-display font-semibold text-lg text-white">Software & Automation Engineer</h3>
                     <span className="inline-block font-mono text-[10px] text-gray-400 bg-white/5 border border-white/5 px-2 py-0.5 rounded uppercase mt-1">2025 — Present</span>
                   </div>
                   <div className="md:col-span-8">
                     <ul className="space-y-2.5 text-xs sm:text-sm text-gray-300 font-sans">
                       <li className="flex items-start gap-2.5">
                         <span className="w-1.5 h-1.5 rounded-full bg-orange-500/80 mt-1.5 flex-shrink-0" />
-                        <span>Led a software development team of 4 engineers to deliver high-impact, full-stack projects annually.</span>
+                        <span>Lead software and automation initiatives, delivering end-to-end college administration, accounting software, and business automation features using Angular, .NET Core, and AI integration tools.</span>
                       </li>
                       <li className="flex items-start gap-2.5">
                         <span className="w-1.5 h-1.5 rounded-full bg-orange-500/80 mt-1.5 flex-shrink-0" />
-                        <span>Architected and developed end-to-end application features leveraging Angular and .NET with Entity Framework.</span>
+                        <span>Architected and developed full-stack application features leveraging Angular 21+ and .NET Core with Entity Framework to streamline academic and financial workflows.</span>
                       </li>
                       <li className="flex items-start gap-2.5">
                         <span className="w-1.5 h-1.5 rounded-full bg-orange-500/80 mt-1.5 flex-shrink-0" />
-                        <span>Designed and maintained robust RESTful APIs using .NET to seamlessly integrate backend services.</span>
+                        <span>Designed and maintained robust RESTful APIs using .NET to seamlessly integrate automated backend services with client applications.</span>
                       </li>
                       <li className="flex items-start gap-2.5">
                         <span className="w-1.5 h-1.5 rounded-full bg-orange-500/80 mt-1.5 flex-shrink-0" />
-                        <span>Developed and managed comprehensive admin dashboards utilizing charts and tables for data visualization.</span>
+                        <span>Developed real-time executive admin dashboards utilizing charts and tables for live data visualization and zero-touch reporting.</span>
                       </li>
                     </ul>
                   </div>
@@ -1151,22 +1152,22 @@ export default function Page() {
                 <div className="grid grid-cols-1 md:grid-cols-12 gap-4 items-start bg-[#09080d]/40 border border-white/5 group-hover:border-white/10 p-6 md:p-8 rounded-2xl backdrop-blur-md transition-all">
                   <div className="md:col-span-4 space-y-1">
                     <span className="font-mono text-xs text-violet-400 font-bold uppercase tracking-wider">RGC Dynamics</span>
-                    <h3 className="font-display font-semibold text-lg text-white">Angular Engineer</h3>
+                    <h3 className="font-display font-semibold text-lg text-white">Angular & Automation Engineer</h3>
                     <span className="inline-block font-mono text-[10px] text-gray-400 bg-white/5 border border-white/5 px-2 py-0.5 rounded uppercase mt-1">2023 — 2025</span>
                   </div>
                   <div className="md:col-span-8">
                     <ul className="space-y-2.5 text-xs sm:text-sm text-gray-300 font-sans">
                       <li className="flex items-start gap-2.5">
                         <span className="w-1.5 h-1.5 rounded-full bg-violet-400 mt-1.5 flex-shrink-0" />
-                        <span>Translated wireframes and designs into robust code, developing and testing complex components.</span>
+                        <span>Translated complex wireframes into high-performance Angular Single Page Applications (SPAs) with ReactiveForms and SCSS.</span>
                       </li>
                       <li className="flex items-start gap-2.5">
                         <span className="w-1.5 h-1.5 rounded-full bg-violet-400 mt-1.5 flex-shrink-0" />
-                        <span>Designed responsive Single Page Applications (SPAs) with Angular components and ReactiveForms.</span>
+                        <span>Engineered interactive store locators and real-time delivery tracking dispatch features with Google Maps API.</span>
                       </li>
                       <li className="flex items-start gap-2.5">
                         <span className="w-1.5 h-1.5 rounded-full bg-violet-400 mt-1.5 flex-shrink-0" />
-                        <span>Extensively used RxJS for handling asynchronous data operations and complex state management.</span>
+                        <span>Extensively used RxJS for handling asynchronous data operations, event pipelines, and complex state management.</span>
                       </li>
                     </ul>
                   </div>
@@ -1180,22 +1181,22 @@ export default function Page() {
                 <div className="grid grid-cols-1 md:grid-cols-12 gap-4 items-start bg-[#09080d]/40 border border-white/5 group-hover:border-white/10 p-6 md:p-8 rounded-2xl backdrop-blur-md transition-all">
                   <div className="md:col-span-4 space-y-1">
                     <span className="font-mono text-xs text-amber-500 font-bold uppercase tracking-wider">SDU ReSource Pro</span>
-                    <h3 className="font-display font-semibold text-lg text-white">Software Engineer</h3>
+                    <h3 className="font-display font-semibold text-lg text-white">Software Engineer & Systems Analyst</h3>
                     <span className="inline-block font-mono text-[10px] text-gray-400 bg-white/5 border border-white/5 px-2 py-0.5 rounded uppercase mt-1">2019 — 2023</span>
                   </div>
                   <div className="md:col-span-8">
                     <ul className="space-y-2.5 text-xs sm:text-sm text-gray-300 font-sans">
                       <li className="flex items-start gap-2.5">
                         <span className="w-1.5 h-1.5 rounded-full bg-amber-500/80 mt-1.5 flex-shrink-0" />
-                        <span>Focused on the development and enhancement of E-commerce and ERP web applications.</span>
+                        <span>Developed and enhanced E-commerce and ERP web applications, optimizing back-office operations and data pipelines.</span>
                       </li>
                       <li className="flex items-start gap-2.5">
                         <span className="w-1.5 h-1.5 rounded-full bg-amber-500/80 mt-1.5 flex-shrink-0" />
-                        <span>Ensured seamless integration of frontend and backend modules while writing high-quality code.</span>
+                        <span>Automated repetitive data entry routines and administrative tasks, eliminating human error in insurance industry workflows.</span>
                       </li>
                       <li className="flex items-start gap-2.5">
                         <span className="w-1.5 h-1.5 rounded-full bg-amber-500/80 mt-1.5 flex-shrink-0" />
-                        <span>Handled server setups and domain hosting integrations alongside comprehensive software enhancements.</span>
+                        <span>Managed server setups, AWS cloud storage integrations, and hosting environments for reliable service delivery.</span>
                       </li>
                     </ul>
                   </div>
@@ -1224,14 +1225,14 @@ export default function Page() {
                   07 / SYNAPTIC LINK
                 </span>
                 <h2 className="text-3xl sm:text-5xl font-display font-medium tracking-tight lowercase">
-                  <CinematicReveal words="let's build something" delay={0.1} />{" "}
+                  <CinematicReveal words="let's automate your" delay={0.1} />{" "}
                   <span className="italic text-orange-400 block sm:inline">
-                    <CinematicReveal words="intelligent." delay={0.25} />
+                    <CinematicReveal words="workflows." delay={0.25} />
                   </span>
                 </h2>
                 <CinematicSubheading delay={0.4}>
                   <p className="text-sm sm:text-base text-gray-400 font-sans leading-relaxed">
-                    I am always looking forward to exploring custom machine learning challenges, agent optimization, advanced vector architecture, and scalable mentor initiatives. Touch base relative to collaborations.
+                    Ready to eliminate repetitive manual tasks, reduce labor overhead, and build high-impact business automation engines? Reach out directly to discuss your automation pipeline.
                   </p>
                 </CinematicSubheading>
               </div>
@@ -1242,7 +1243,7 @@ export default function Page() {
                   Quick digital mind query
                 </span>
                 <p className="text-xs text-gray-300 mb-3 font-sans">
-                  You can chat with my digital clone immediately. Ask about my models or contact details directly.
+                  You can chat with my digital clone immediately. Ask about my n8n, Make, or custom software automation solutions.
                 </p>
                 <button
                   onClick={() => setIsChatOpen(true)}
@@ -1340,7 +1341,7 @@ export default function Page() {
             </span>
             <span className="font-display font-medium text-white text-sm block font-bold">Fasal Gafoor K</span>
             <span className="font-mono text-[10px] text-gray-400 block uppercase tracking-widest">
-              Engineering scalable web stacks
+              Automating business processes & engineering full-stack systems
             </span>
           </div>
 

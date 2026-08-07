@@ -18,8 +18,8 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Fasal Gafoor K | Full Stack Engineer Portfolio',
-  description: 'Interactive portfolio of Fasal Gafoor K, an AI-driven Full Stack Software Engineer creating dynamic, scalable solutions.',
+  title: 'Fasal Gafoor K | Business Automation Specialist & Systems Architect',
+  description: 'Portfolio of Fasal Gafoor K, a Business Automation Specialist engineering autonomous AI workflows, zero-touch business pipelines, Angular 21+ interfaces, .NET/Node backends, and AWS infrastructure.',
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

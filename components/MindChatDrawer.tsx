@@ -16,10 +16,10 @@ interface MindChatDrawerProps {
 }
 
 const PRESET_PROMPTS = [
-  "What web stacks and frameworks are you an expert in?",
-  "Tell me about the Smarttaxi fleet management system.",
-  "What is your experience with AWS server-side infrastructure?",
-  "How can I contact or hire you?",
+  "How can you automate my business processes using n8n & AI?",
+  "Tell me about your WhatsApp API & Excel automation solutions.",
+  "How did you reduce Smarttaxi logistics overhead by 40%?",
+  "What are your core full-stack & cloud technologies?",
 ];
 
 const LOADING_STATUSES = [
@@ -33,7 +33,7 @@ export default function MindChatDrawer({ isOpen, onClose }: MindChatDrawerProps)
   const [messages, setMessages] = useState<Message[]>([
     {
       role: "assistant",
-      content: "Hello traveler. I am Fasal's specialized Digital Brain. Ask me anything about his technical expertise in Full Stack development, AWS, or AI-driven systems.",
+      content: "Hello! I am Fasal's specialized Digital Brain. Ask me anything about his expertise in Business Automation, n8n & Make.com workflows, WhatsApp API, custom Angular/.NET software, or AWS infrastructure.",
     },
   ]);
   const [inputText, setInputText] = useState("");
